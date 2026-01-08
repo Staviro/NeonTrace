@@ -22,6 +22,7 @@ class NeonTrace {
 
   _print(type, msg, args) {
     if (!this._shouldLog(type)) return;
+    if (!args) args = {};
     const _prefix = args["prefix"] ?? this.prefix;
     delete args["prefix"];
     console.log(
@@ -33,19 +34,19 @@ class NeonTrace {
     );
   }
 
-  debug(m, { ...a } = {}) {
+  debug(m, a) {
     this._print("debug", m, a);
   }
-  info(m, { ...a } = {}) {
+  info(m, a) {
     this._print("info", m, a);
   }
-  success(m, { ...a } = {}) {
+  success(m, a) {
     this._print("success", m, a);
   }
-  warn(m, { ...a } = {}) {
+  warn(m, a) {
     this._print("warn", m, a);
   }
-  error(m, { ...a } = {}) {
+  error(m, a) {
     this._print("error", m, a);
   }
 }
