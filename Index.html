@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeonTrace</title>
+</head>
+
+<body>
+    <script src="./content/lib/neon-trace.js"></script>
+    <script>
+        const log = new NeonTrace({ prefix: 'Auth Service' });
+
+        log.success(": User authenticated successfully");
+        log.info(": Session created", { prefix: "User Service" });
+        log.error(": Database connection failed", { prefix: "User Service", code: 500 });
+        log.warn(": A fatal error has occurred", { prefix: "Exception" });
+        log.debug(": Application requires a reboot", { prefix: "Debug Service" });
+    </script>
+</body>
+
+</html>
