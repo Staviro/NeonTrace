@@ -1,0 +1,20 @@
+{
+  "name": "neontrace",
+  "version": "1.0.0",
+  "description": "NeonTrace replaces boring, monochromatic logs with high-contrast, \"neon\" styled outputs that make debugging faster and more intuitive.",
+  "homepage": "https://github.com/Staviro/NeonTrace#readme",
+  "bugs": {
+    "url": "https://github.com/Staviro/NeonTrace/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Staviro/NeonTrace.git"
+  },
+  "license": "MIT",
+  "author": "Joseph Morukhuladi",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "node index.mjs"
+  }
+}
